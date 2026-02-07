@@ -1,0 +1,68 @@
+import type { Preset } from "@/types"
+
+export const PRESETS: Preset[] = [
+  {
+    id: "apple69",
+    name: 'iPhone 6.9"',
+    store: "apple",
+    width: 1320,
+    height: 2868,
+    suffix: "apple69",
+  },
+  {
+    id: "apple67",
+    name: 'iPhone 6.7"',
+    store: "apple",
+    width: 1290,
+    height: 2796,
+    suffix: "apple67",
+  },
+  {
+    id: "apple65",
+    name: 'iPhone 6.5"',
+    store: "apple",
+    width: 1242,
+    height: 2688,
+    suffix: "apple65",
+  },
+  {
+    id: "apple55",
+    name: 'iPhone 5.5"',
+    store: "apple",
+    width: 1242,
+    height: 2208,
+    suffix: "apple55",
+  },
+  {
+    id: "ipad13",
+    name: 'iPad 13"',
+    store: "apple",
+    width: 2064,
+    height: 2752,
+    suffix: "ipad13",
+  },
+  {
+    id: "ipad129",
+    name: 'iPad 12.9"',
+    store: "apple",
+    width: 2048,
+    height: 2732,
+    suffix: "ipad129",
+  },
+  {
+    id: "google_phone",
+    name: "Phone",
+    store: "google",
+    width: 1080,
+    height: 1920,
+    suffix: "google_phone",
+  },
+  {
+    id: "google_tablet",
+    name: 'Tablet 10"',
+    store: "google",
+    width: 1200,
+    height: 1920,
+    suffix: "google_tablet",
+  },
+]
