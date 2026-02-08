@@ -2,12 +2,30 @@
 
 A simple client-side tool to crop app screenshots for Apple App Store and Google Play Store submissions. Upload multiple screenshots, position crop guides for each store preset, and export everything as a ZIP.
 
+## Requirements
+
+- [Node.js](https://nodejs.org/) 18+
+- npm (comes with Node.js)
+
 ## Getting Started
 
 ```bash
+git clone https://github.com/luizhbesper/appstore-screenshots.git
+cd appstore-screenshots
 npm install
 npm run dev
 ```
+
+Open `http://localhost:5173` in your browser.
+
+To build for production:
+
+```bash
+npm run build
+npm run preview
+```
+
+The `dist/` folder can be deployed to any static hosting (Vercel, Netlify, GitHub Pages, etc.).
 
 ## How to Use
 
@@ -43,14 +61,6 @@ screenshots.zip
 │   ├── screen2_apple69.png
 │   └── ...
 ```
-
-## Tech Stack
-
-- React + TypeScript + Vite
-- Tailwind CSS v4
-- shadcn/ui
-- react-image-crop
-- JSZip + FileSaver.js
 
 ## License
 
